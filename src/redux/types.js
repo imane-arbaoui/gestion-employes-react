@@ -1,0 +1,6 @@
+export const ajouter = "ajouterDepartement"
+export const modifier = "modifierDepartement"
+export const supprimer = "supprimerDepartement"
+export const modifierEmploye = "modifierEmploye"
+export const ajouterAbsence = "ajouterAbsence"
+export const supprimerAbsence = "SUPPRIMER_ABSENCE"
