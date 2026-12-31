@@ -18,3 +18,7 @@ Application web réalisée avec React et Redux pour gérer les départements, le
 npm install
 npm start
 ```
+ ## Aperçu
+
+
+ <img width="1720" height="823" alt="image" src="https://github.com/user-attachments/assets/956e9665-c7be-43b5-957a-82df41d93db6" />
